@@ -1,3 +1,5 @@
+[![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.md)
+
 ## Infographic vs Data Visualization
 Let's clarify what you are expected to make:
 - An infographic provides information in the form of an image.
